@@ -23,12 +23,11 @@ If questions arise, contact Michael Keith
 | Clock file start | 2006-10-13 MJD 54021.4 |
 | Clock file end | 2021-02-22 MJD 59268.0 |
 | Update interval (days) | 7 |
-| Last update attempt | 2026-11-23 |
+| Last update attempt | 2026-11-30 |
 | Last update result | Unchanged |
 
 Log entries from the last few update attempts:
 ```
-2026-09-19 22:26:05.146 - Unchanged
 2026-09-26 23:03:40.924 - Unchanged
 2026-10-03 23:15:05.440 - Unchanged
 2026-10-10 23:44:18.142 - Unchanged
@@ -38,6 +37,7 @@ Log entries from the last few update attempts:
 2026-11-08 23:53:30.936 - Unchanged
 2026-11-16 00:06:00.241 - Unchanged
 2026-11-23 01:02:34.230 - Unchanged
+2026-11-30 02:05:54.277 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/T2runtime/clock/jbdfb2jb.clk.log)
 
