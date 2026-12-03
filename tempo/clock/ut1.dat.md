@@ -30,12 +30,11 @@ If there are any questions, contact Anne Archibald
 | File start | 1973-01-02 MJD 41684.0 |
 | File end | 2027-11-26 MJD 61735.0 |
 | Update interval (days) | 0 |
-| Last update attempt | 2026-12-02 |
+| Last update attempt | 2026-12-03 |
 | Last update result | Unchanged |
 
 Log entries from the last few update attempts:
 ```
-2026-11-23 01:02:49.990 - Unchanged
 2026-11-24 04:56:09.634 - Updated
 2026-11-25 03:36:07.629 - Unchanged
 2026-11-26 02:59:29.560 - Unchanged
@@ -45,5 +44,6 @@ Log entries from the last few update attempts:
 2026-11-30 02:06:09.117 - Unchanged
 2026-12-01 09:30:18.232 - Updated
 2026-12-02 16:20:01.353 - Unchanged
+2026-12-03 20:39:23.433 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/tempo/clock/ut1.dat.log)
