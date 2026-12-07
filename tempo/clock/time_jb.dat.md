@@ -17,12 +17,11 @@ up-to-date.
 | Clock file start | 2006-10-13 MJD 54021.4 |
 | Clock file end | 2019-05-13 MJD 58616.2 |
 | Update interval (days) | 7 |
-| Last update attempt | 2026-11-30 |
+| Last update attempt | 2026-12-07 |
 | Last update result | Unchanged |
 
 Log entries from the last few update attempts:
 ```
-2026-09-26 23:03:40.591 - Unchanged
 2026-10-03 23:15:04.753 - Unchanged
 2026-10-10 23:44:17.732 - Unchanged
 2026-10-18 22:33:02.069 - Unchanged
@@ -32,6 +31,7 @@ Log entries from the last few update attempts:
 2026-11-16 00:05:59.833 - Unchanged
 2026-11-23 01:02:33.580 - Unchanged
 2026-11-30 02:05:53.927 - Unchanged
+2026-12-07 02:01:20.010 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/tempo/clock/time_jb.dat.log)
 

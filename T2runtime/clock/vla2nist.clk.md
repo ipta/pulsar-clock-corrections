@@ -17,12 +17,11 @@ up-to-date.
 | Clock file start | 1990-10-27 MJD 48191.2 |
 | Clock file end | 1993-11-13 MJD 49304.0 |
 | Update interval (days) | 7 |
-| Last update attempt | 2026-11-30 |
+| Last update attempt | 2026-12-07 |
 | Last update result | Unchanged |
 
 Log entries from the last few update attempts:
 ```
-2026-09-26 23:03:41.569 - Unchanged
 2026-10-03 23:15:06.370 - Unchanged
 2026-10-10 23:44:18.952 - Unchanged
 2026-10-18 22:33:03.717 - Unchanged
@@ -32,6 +31,7 @@ Log entries from the last few update attempts:
 2026-11-16 00:06:00.961 - Unchanged
 2026-11-23 01:02:35.119 - Unchanged
 2026-11-30 02:05:54.890 - Unchanged
+2026-12-07 02:01:21.757 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/T2runtime/clock/vla2nist.clk.log)
 

@@ -21,12 +21,11 @@ If questions arise, contact Ryan Shannon <rshannon@swin.edu.au>
 | Clock file start | 2019-01-01 MJD 58484.0 |
 | Clock file end | 2026-04-10 MJD 61141.0 |
 | Update interval (days) | 7 |
-| Last update attempt | 2026-11-30 |
+| Last update attempt | 2026-12-07 |
 | Last update result | Validation failed |
 
 Log entries from the last few update attempts:
 ```
-2026-09-26 23:03:55.634 - Validation failed: New version of T2runtime/clock/mk2utc_observatory.clk MJDs differ from old version where they overlap in 7 places
 2026-10-03 23:15:21.184 - Validation failed: New version of T2runtime/clock/mk2utc_observatory.clk MJDs differ from old version where they overlap in 7 places
 2026-10-10 23:44:30.838 - Validation failed: New version of T2runtime/clock/mk2utc_observatory.clk MJDs differ from old version where they overlap in 7 places
 2026-10-18 22:33:29.336 - Validation failed: New version of T2runtime/clock/mk2utc_observatory.clk MJDs differ from old version where they overlap in 7 places
@@ -36,6 +35,7 @@ Log entries from the last few update attempts:
 2026-11-16 00:06:18.553 - Validation failed: New version of T2runtime/clock/mk2utc_observatory.clk MJDs differ from old version where they overlap in 7 places
 2026-11-23 01:02:46.718 - Validation failed: New version of T2runtime/clock/mk2utc_observatory.clk MJDs differ from old version where they overlap in 7 places
 2026-11-30 02:06:06.963 - Validation failed: New version of T2runtime/clock/mk2utc_observatory.clk MJDs differ from old version where they overlap in 7 places
+2026-12-07 02:01:33.203 - Validation failed: New version of T2runtime/clock/mk2utc_observatory.clk MJDs differ from old version where they overlap in 7 places
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/T2runtime/clock/mk2utc_observatory.clk.log)
 

@@ -16,12 +16,11 @@ This file is pulled from the FAST_ClockFile repository.
 | Clock file start | 2017-07-27 MJD 57961.0 |
 | Clock file end | 2025-08-25 MJD 60913.0 |
 | Update interval (days) | 7 |
-| Last update attempt | 2026-11-30 |
+| Last update attempt | 2026-12-07 |
 | Last update result | Failed to download |
 
 Log entries from the last few update attempts:
 ```
-2026-09-26 23:03:41.685 - Failed to download: HTTP Error 404: Not Found
 2026-10-03 23:15:06.513 - Failed to download: HTTP Error 404: Not Found
 2026-10-10 23:44:19.076 - Failed to download: HTTP Error 404: Not Found
 2026-10-18 22:33:03.886 - Failed to download: HTTP Error 404: Not Found
@@ -31,6 +30,7 @@ Log entries from the last few update attempts:
 2026-11-16 00:06:01.065 - Failed to download: HTTP Error 404: Not Found
 2026-11-23 01:02:35.501 - Failed to download: HTTP Error 404: Not Found
 2026-11-30 02:05:54.993 - Failed to download: HTTP Error 404: Not Found
+2026-12-07 02:01:21.909 - Failed to download: HTTP Error 404: Not Found
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/tempo/clock/time_fast.dat.log)
 
