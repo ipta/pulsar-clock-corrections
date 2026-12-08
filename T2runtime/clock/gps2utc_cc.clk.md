@@ -29,12 +29,11 @@ about the BIPM's published corrections, contact <tai@bipm.org>.
 | Clock file start | 1993-01-01 MJD 48988.0 |
 | Clock file end | 2026-10-31 MJD 61344.0 |
 | Update interval (days) | 1 |
-| Last update attempt | 2026-12-07 |
+| Last update attempt | 2026-12-08 |
 | Last update result | Unchanged |
 
 Log entries from the last few update attempts:
 ```
-2026-11-26 02:59:28.413 - Unchanged
 2026-11-27 03:02:25.138 - Unchanged
 2026-11-28 02:53:03.434 - Unchanged
 2026-11-30 02:05:52.667 - Unchanged
@@ -44,6 +43,7 @@ Log entries from the last few update attempts:
 2026-12-05 02:35:52.341 - Unchanged
 2026-12-06 01:52:03.801 - Unchanged
 2026-12-07 02:01:17.699 - Unchanged
+2026-12-08 06:51:28.193 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/T2runtime/clock/gps2utc_cc.clk.log)
 
