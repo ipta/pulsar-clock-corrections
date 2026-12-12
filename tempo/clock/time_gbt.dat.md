@@ -36,14 +36,13 @@ If questions arise, contact Ryan S. Lynch <rlynch@nrao.edu>.
 | Format | tempo |
 | Bogus last correction | False |
 | Clock file start | 2000-12-31 MJD 51909.5 |
-| Clock file end | 2026-12-10 MJD 61384.5 |
+| Clock file end | 2026-12-11 MJD 61385.5 |
 | Update interval (days) | 1 |
-| Last update attempt | 2026-12-11 |
+| Last update attempt | 2026-12-12 |
 | Last update result | Updated |
 
 Log entries from the last few update attempts:
 ```
-2026-11-30 02:05:52.968 - Updated
 2026-12-01 09:30:17.670 - Updated
 2026-12-02 16:19:59.588 - Updated
 2026-12-03 20:39:22.926 - Updated
@@ -53,12 +52,13 @@ Log entries from the last few update attempts:
 2026-12-08 06:51:28.458 - Updated
 2026-12-10 08:58:47.470 - Updated
 2026-12-11 10:29:39.482 - Updated
+2026-12-12 10:40:57.886 - Updated
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/tempo/clock/time_gbt.dat.log)
 
 Leading comments from clock file:
 
-     -2740.50       0.0        -0.503 1    32764-dec
+     -2740.50       0.0        -0.503 1    32765-dec
      -2612.50       0.0        -0.503 1    00-dec-00
 
 
