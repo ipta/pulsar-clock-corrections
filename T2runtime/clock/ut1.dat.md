@@ -28,14 +28,13 @@ If there are any questions, contact Anne Archibald
 | File | `T2runtime/clock/ut1.dat` |
 | Authority | observatory |
 | File start | 1973-01-02 MJD 41684.0 |
-| File end | 2027-12-03 MJD 61742.0 |
+| File end | 2027-12-10 MJD 61749.0 |
 | Update interval (days) | 0 |
-| Last update attempt | 2026-12-13 |
-| Last update result | Unchanged |
+| Last update attempt | 2026-12-14 |
+| Last update result | Updated |
 
 Log entries from the last few update attempts:
 ```
-2026-12-03 20:39:23.466 - Unchanged
 2026-12-05 02:35:53.353 - Unchanged
 2026-12-06 01:52:05.204 - Unchanged
 2026-12-07 02:01:37.132 - Unchanged
@@ -45,5 +44,6 @@ Log entries from the last few update attempts:
 2026-12-11 10:29:40.208 - Unchanged
 2026-12-12 10:40:58.506 - Unchanged
 2026-12-13 08:45:28.932 - Unchanged
+2026-12-14 09:05:14.814 - Updated
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/T2runtime/clock/ut1.dat.log)
