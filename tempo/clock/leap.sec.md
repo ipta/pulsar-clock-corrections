@@ -26,7 +26,6 @@ If there are any questions, contact Anne Archibald
 
 Log entries from the last few update attempts:
 ```
-2026-12-08 06:51:28.533 - Unchanged
 2026-12-09 04:54:25.851 - Unchanged
 2026-12-10 08:58:48.609 - Unchanged
 2026-12-11 10:29:39.601 - Unchanged
@@ -36,5 +35,6 @@ Log entries from the last few update attempts:
 2026-12-15 15:04:03.802 - Unchanged
 2026-12-16 09:15:05.699 - Unchanged
 2026-12-17 01:33:00.634 - Unchanged
+2026-12-17 23:42:39.552 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/tempo/clock/leap.sec.log)
