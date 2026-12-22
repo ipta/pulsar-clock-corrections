@@ -35,12 +35,11 @@ we retain it.
 | Clock file start | 1858-11-17 MJD 0.0 |
 | Clock file end | 2026-10-31 MJD 61344.1 |
 | Update interval (days) | 7 |
-| Last update attempt | 2026-12-14 |
+| Last update attempt | 2026-12-22 |
 | Last update result | Unchanged |
 
 Log entries from the last few update attempts:
 ```
-2026-10-10 23:44:23.651 - Unchanged
 2026-10-18 22:33:18.604 - Unchanged
 2026-10-25 22:44:22.479 - Updated
 2026-11-01 23:46:28.487 - Unchanged
@@ -50,6 +49,7 @@ Log entries from the last few update attempts:
 2026-11-30 02:06:00.042 - Unchanged
 2026-12-07 02:01:26.147 - Unchanged
 2026-12-14 09:04:59.288 - Unchanged
+2026-12-22 02:18:16.406 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/T2runtime/clock/pks2gps.clk.log)
 

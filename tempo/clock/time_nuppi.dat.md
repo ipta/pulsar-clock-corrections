@@ -17,12 +17,11 @@ up-to-date.
 | Clock file start | 2005-03-07 MJD 53436.0 |
 | Clock file end | 2015-11-08 MJD 57334.6 |
 | Update interval (days) | 7 |
-| Last update attempt | 2026-12-14 |
+| Last update attempt | 2026-12-22 |
 | Last update result | Unchanged |
 
 Log entries from the last few update attempts:
 ```
-2026-10-10 23:44:25.298 - Unchanged
 2026-10-18 22:33:20.779 - Unchanged
 2026-10-25 22:44:24.685 - Unchanged
 2026-11-01 23:46:30.958 - Unchanged
@@ -32,6 +31,7 @@ Log entries from the last few update attempts:
 2026-11-30 02:06:02.993 - Unchanged
 2026-12-07 02:01:28.510 - Unchanged
 2026-12-14 09:05:01.865 - Unchanged
+2026-12-22 02:18:23.510 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/tempo/clock/time_nuppi.dat.log)
 

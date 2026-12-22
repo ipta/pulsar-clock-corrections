@@ -22,12 +22,11 @@ thus here) can be expected to be somewhat up to date.
 | Clock file start | 2003-12-01 MJD 52974.0 |
 | Clock file end | 2025-09-26 MJD 60944.0 |
 | Update interval (days) | 7 |
-| Last update attempt | 2026-12-14 |
+| Last update attempt | 2026-12-22 |
 | Last update result | Unchanged |
 
 Log entries from the last few update attempts:
 ```
-2026-10-10 23:44:33.014 - Unchanged
 2026-10-18 22:33:31.854 - Unchanged
 2026-10-25 22:44:38.459 - Unchanged
 2026-11-01 23:46:37.082 - Unchanged
@@ -37,6 +36,7 @@ Log entries from the last few update attempts:
 2026-11-30 02:06:08.707 - Unchanged
 2026-12-07 02:01:36.550 - Unchanged
 2026-12-14 09:05:14.307 - Unchanged
+2026-12-22 02:18:31.475 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/T2runtime/clock/obspm2gps.clk.log)
 

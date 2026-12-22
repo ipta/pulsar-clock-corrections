@@ -27,12 +27,11 @@ are from the column C0').
 | Clock file start | 1993-01-01 MJD 48988.0 |
 | Clock file end | 2024-12-30 MJD 60674.0 |
 | Update interval (days) | 7 |
-| Last update attempt | 2026-12-14 |
+| Last update attempt | 2026-12-22 |
 | Last update result | Unchanged |
 
 Log entries from the last few update attempts:
 ```
-2026-10-10 23:40:36.563 - Unchanged
 2026-10-18 22:29:20.922 - Unchanged
 2026-10-25 22:40:31.766 - Unchanged
 2026-11-01 23:42:43.034 - Unchanged
@@ -42,6 +41,7 @@ Log entries from the last few update attempts:
 2026-11-30 02:02:19.041 - Unchanged
 2026-12-07 01:57:31.226 - Unchanged
 2026-12-14 09:01:05.548 - Unchanged
+2026-12-22 02:14:22.531 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/T2runtime/clock/gpst2utc_tempo2.clk.log)
 

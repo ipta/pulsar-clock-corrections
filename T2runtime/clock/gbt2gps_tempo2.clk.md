@@ -17,12 +17,11 @@ up-to-date.
 | Clock file start | 2000-12-31 MJD 51909.5 |
 | Clock file end | 2020-02-25 MJD 58904.5 |
 | Update interval (days) | 7 |
-| Last update attempt | 2026-12-14 |
+| Last update attempt | 2026-12-22 |
 | Last update result | Unchanged |
 
 Log entries from the last few update attempts:
 ```
-2026-10-10 23:44:17.197 - Unchanged
 2026-10-18 22:33:01.068 - Unchanged
 2026-10-25 22:44:15.333 - Unchanged
 2026-11-01 23:46:21.576 - Unchanged
@@ -32,6 +31,7 @@ Log entries from the last few update attempts:
 2026-11-30 02:05:53.252 - Unchanged
 2026-12-07 02:01:19.187 - Unchanged
 2026-12-14 09:04:51.834 - Unchanged
+2026-12-22 02:18:08.875 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/T2runtime/clock/gbt2gps_tempo2.clk.log)
 

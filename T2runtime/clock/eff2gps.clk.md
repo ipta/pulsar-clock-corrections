@@ -20,12 +20,11 @@ the comments.
 | Clock file start | 1993-11-29 MJD 49320.0 |
 | Clock file end | 2015-06-22 MJD 57195.5 |
 | Update interval (days) | 7 |
-| Last update attempt | 2026-12-14 |
+| Last update attempt | 2026-12-22 |
 | Last update result | Unchanged |
 
 Log entries from the last few update attempts:
 ```
-2026-10-10 23:44:24.481 - Unchanged
 2026-10-18 22:33:19.619 - Unchanged
 2026-10-25 22:44:23.468 - Unchanged
 2026-11-01 23:46:29.305 - Unchanged
@@ -35,6 +34,7 @@ Log entries from the last few update attempts:
 2026-11-30 02:06:00.639 - Unchanged
 2026-12-07 02:01:27.233 - Unchanged
 2026-12-14 09:05:00.557 - Unchanged
+2026-12-22 02:18:22.408 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/T2runtime/clock/eff2gps.clk.log)
 

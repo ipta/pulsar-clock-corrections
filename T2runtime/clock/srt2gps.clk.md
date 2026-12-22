@@ -17,12 +17,11 @@ up-to-date.
 | Clock file start | 2013-03-20 MJD 56371.0 |
 | Clock file end | 2019-12-11 MJD 58828.0 |
 | Update interval (days) | 7 |
-| Last update attempt | 2026-12-14 |
+| Last update attempt | 2026-12-22 |
 | Last update result | Unchanged |
 
 Log entries from the last few update attempts:
 ```
-2026-10-10 23:44:24.190 - Unchanged
 2026-10-18 22:33:19.265 - Unchanged
 2026-10-25 22:44:23.076 - Unchanged
 2026-11-01 23:46:28.999 - Unchanged
@@ -32,6 +31,7 @@ Log entries from the last few update attempts:
 2026-11-30 02:06:00.458 - Unchanged
 2026-12-07 02:01:26.815 - Unchanged
 2026-12-14 09:05:00.053 - Unchanged
+2026-12-22 02:18:21.936 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/T2runtime/clock/srt2gps.clk.log)
 
