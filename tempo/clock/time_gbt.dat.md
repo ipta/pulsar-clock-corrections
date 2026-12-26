@@ -43,7 +43,6 @@ If questions arise, contact Ryan S. Lynch <rlynch@nrao.edu>.
 
 Log entries from the last few update attempts:
 ```
-2026-12-14 09:04:51.205 - Updated
 2026-12-15 15:04:03.725 - Unchanged
 2026-12-17 01:33:00.517 - Updated
 2026-12-18 23:50:26.875 - Updated
@@ -53,6 +52,7 @@ Log entries from the last few update attempts:
 2026-12-24 00:35:31.729 - Failed to download: <urlopen error timed out>
 2026-12-25 00:28:12.466 - Failed to download: <urlopen error timed out>
 2026-12-26 00:22:10.235 - Failed to download: <urlopen error timed out>
+2026-12-26 23:52:36.387 - Failed to download: <urlopen error timed out>
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/tempo/clock/time_gbt.dat.log)
 

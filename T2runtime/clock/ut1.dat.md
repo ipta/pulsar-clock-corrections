@@ -35,7 +35,6 @@ If there are any questions, contact Anne Archibald
 
 Log entries from the last few update attempts:
 ```
-2026-12-17 01:33:01.239 - Unchanged
 2026-12-17 23:42:39.934 - Unchanged
 2026-12-18 23:50:27.619 - Unchanged
 2026-12-19 23:16:44.693 - Unchanged
@@ -45,5 +44,6 @@ Log entries from the last few update attempts:
 2026-12-24 00:35:32.425 - Unchanged
 2026-12-25 00:28:14.023 - Unchanged
 2026-12-26 00:22:10.980 - Unchanged
+2026-12-26 23:52:37.123 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/T2runtime/clock/ut1.dat.log)

@@ -37,7 +37,6 @@ about the BIPM's published corrections, contact <tai@bipm.org>.
 
 Log entries from the last few update attempts:
 ```
-2026-12-14 09:04:50.192 - Unchanged
 2026-12-15 15:04:03.390 - Unchanged
 2026-12-17 01:32:59.575 - Unchanged
 2026-12-18 23:50:26.332 - Unchanged
@@ -47,6 +46,7 @@ Log entries from the last few update attempts:
 2026-12-24 00:35:21.596 - Unchanged
 2026-12-25 00:28:02.270 - Unchanged
 2026-12-26 00:22:00.078 - Unchanged
+2026-12-26 23:52:26.285 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/T2runtime/clock/gps2utc.clk.log)
 
