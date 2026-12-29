@@ -23,12 +23,11 @@ thus here) can be expected to be somewhat up to date.
 | Clock file start | 2012-10-29 MJD 56230.0 |
 | Clock file end | 2014-03-04 MJD 56720.0 |
 | Update interval (days) | 7 |
-| Last update attempt | 2026-12-22 |
+| Last update attempt | 2026-12-29 |
 | Last update result | Unchanged |
 
 Log entries from the last few update attempts:
 ```
-2026-10-18 22:33:20.403 - Unchanged
 2026-10-25 22:44:24.183 - Unchanged
 2026-11-01 23:46:29.893 - Unchanged
 2026-11-08 23:53:38.645 - Unchanged
@@ -38,6 +37,7 @@ Log entries from the last few update attempts:
 2026-12-07 02:01:28.177 - Unchanged
 2026-12-14 09:05:01.590 - Unchanged
 2026-12-22 02:18:23.297 - Unchanged
+2026-12-29 03:08:50.325 - Unchanged
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/T2runtime/clock/leap2effix.clk.log)
 

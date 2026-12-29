@@ -28,14 +28,13 @@ If there are any questions, contact Anne Archibald
 | File | `tempo/clock/ut1.dat` |
 | Authority | observatory |
 | File start | 1973-01-02 MJD 41684.0 |
-| File end | 2027-12-10 MJD 61749.0 |
+| File end | 2027-12-24 MJD 61763.0 |
 | Update interval (days) | 0 |
-| Last update attempt | 2026-12-28 |
-| Last update result | Unchanged |
+| Last update attempt | 2026-12-29 |
+| Last update result | Updated |
 
 Log entries from the last few update attempts:
 ```
-2026-12-18 23:50:27.570 - Unchanged
 2026-12-19 23:16:44.660 - Unchanged
 2026-12-20 23:47:31.412 - Unchanged
 2026-12-22 02:18:31.914 - Unchanged
@@ -45,5 +44,6 @@ Log entries from the last few update attempts:
 2026-12-26 00:22:10.930 - Unchanged
 2026-12-26 23:52:37.074 - Unchanged
 2026-12-28 00:07:21.469 - Unchanged
+2026-12-29 03:08:59.757 - Updated
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/tempo/clock/ut1.dat.log)
