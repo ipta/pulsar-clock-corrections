@@ -38,12 +38,11 @@ If questions arise, contact Ryan S. Lynch <rlynch@nrao.edu>.
 | Clock file start | 2000-12-31 MJD 51909.5 |
 | Clock file end | 2026-12-20 MJD 61394.5 |
 | Update interval (days) | 1 |
-| Last update attempt | 2026-12-31 |
-| Last update result | Failed to download |
+| Last update attempt | 2027-01-01 |
+| Last update result | Validation failed |
 
 Log entries from the last few update attempts:
 ```
-2026-12-19 23:16:44.150 - Updated
 2026-12-20 23:47:30.764 - Updated
 2026-12-22 02:18:08.359 - Updated
 2026-12-24 00:35:31.729 - Failed to download: <urlopen error timed out>
@@ -53,6 +52,7 @@ Log entries from the last few update attempts:
 2026-12-28 00:07:21.040 - Failed to download: <urlopen error timed out>
 2026-12-29 03:08:40.949 - Failed to download: <urlopen error timed out>
 2026-12-31 01:13:23.995 - Failed to download: <urlopen error timed out>
+2027-01-01 01:32:21.210 - Validation failed: New version of tempo/clock/time_gbt.dat has decreased from 9276 to 0 measurements.
 ```
 [Full log](https://raw.githubusercontent.com/ipta/pulsar-clock-corrections/main/log/tempo/clock/time_gbt.dat.log)
 
